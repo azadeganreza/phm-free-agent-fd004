@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-Specific (phm-free-agent-fd004) ---
+
+# Custom local virtual environment
+phm_venv/
+
+# Temporary verifier & evaluation artifacts
+_smoke_input.txt
+_smoke_output.csv
+experiments/.lock
+agent_preds.csv
+
+# Large trained model weights (avoid hitting GitHub 50-100 MB limits)
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+*.ubj
+*.h5
+*.onnx
+
+# Editor, OS, and Office temporary files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+
+# Raw NASA C-MAPSS dataset files (downloaded separately per DATA_INSTRUCTIONS.md)
+data/dev_units.txt
+dev_units.txt
+test_FD004.txt
+RUL_FD004.txt
+train_FD004.txt
+CMAPSSData.zip
